@@ -1,4 +1,4 @@
-# Description
+## Description
 
 Automatically adds `http://` prefix to URLs while resolving the website address.
 
