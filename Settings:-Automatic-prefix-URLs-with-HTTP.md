@@ -2,6 +2,8 @@
 
 Automatically adds `http://` prefix to URLs while resolving the website address.
 
+Don't worry, this option **will not** edit the URL field in your password entry.
+
 ## Instructions
 
 This setting can be changed on:
