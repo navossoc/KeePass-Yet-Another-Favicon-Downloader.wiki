@@ -39,6 +39,8 @@ Copyright (C) 2002-2014 Novell, Inc, Xamarin Inc and Contributors. www.mono-proj
 	GC:            sgen (concurrent by default)
 ```
 
+The default Debian package is version 4.6.x, it should output something higher, like 5.18.x.
+
 # Troubleshooting SSL/TLS issues:
 
 If you are having problems making HTTPS connections, try the following:
