@@ -1,6 +1,7 @@
 ## Description
 
 Automatically adds `https://` prefix to URLs while resolving the website address.
+If an error occurs, it will fallback to `http://` prefix.
 
 Don't worry, this option **will not** edit the URL field in your password entry.
 
